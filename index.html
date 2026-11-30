@@ -1,0 +1,1406 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 1. SEO -->
+    <title>Ponto Rubro | Moda Feminina Y2K, Dark e Streetwear</title>
+
+    <meta name="description"
+        content="Ponto Rubro: loja de moda feminina nos estilos Dark Feminine, Streetwear e Y2K. Confira nossa coleção e encontre seu estilo.">
+    <meta name="keywords" content="moda feminina, roupas Y2K, Dark Feminine, Streetwear, Ponto Rubro, Juiz de Fora">
+    <meta name="author" content="Ponto Rubro">
+    <link rel="canonical" href="https://letycianebarbosa.github.io/adm3/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ponto Rubro | Moda Feminina">
+    <meta property="og:description"
+        content="Conheça a coleção Ponto Rubro e descubra os estilos Dark Feminine, Streetwear e Y2K.">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23a3153d'/><text x='50' y='70' font-size='65' text-anchor='middle' fill='white'>P</text></svg>">
+
+    <!-- 2. DADOS ESTRUTURADOS -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Ponto Rubro",
+        "description": "Loja de moda feminina com roupas nos estilos Dark Feminine, Streetwear e Y2K.",
+        "url": "https://letycianebarbosa.github.io/adm3/",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Juiz de Fora",
+            "addressRegion": "MG",
+            "addressCountry": "BR"
+        }
+    }
+    </script>
+
+    <!-- 3. CSS -->
+    <style>
+        :root {
+            --primaria: #a3153d;
+            --primaria-esc: #75102c;
+            --clara: #f7e9ee;
+            --texto: #222222;
+            --suave: #666666;
+            --fundo: #ffffff;
+            --alt: #f5f5f5;
+            --borda: #dddddd;
+            --ok: #16a34a;
+            --max: 1100px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .skip {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: var(--primaria);
+            color: white;
+            padding: 10px;
+        }
+
+        .skip:focus {
+            left: 0;
+        }
+
+        /* Cabeçalho */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: #111111;
+            border-bottom: 2px solid var(--primaria);
+        }
+
+        .wrap {
+            max-width: var(--max);
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 20px;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .logo-box {
+            width: 35px;
+            height: 35px;
+            background: var(--primaria);
+            color: white;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 7px 10px;
+            font-size: 14px;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: var(--primaria);
+        }
+
+        /* Botões */
+
+        .btn {
+            display: inline-block;
+            background: var(--primaria);
+            color: white;
+            padding: 11px 22px;
+            border-radius: 5px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: var(--primaria-esc);
+        }
+
+        .btn-out {
+            background: white;
+            color: var(--primaria);
+            border: 2px solid var(--primaria);
+        }
+
+        .btn-out:hover {
+            background: var(--clara);
+        }
+
+        /* Apresentação */
+
+        section {
+            padding: 50px 0;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--clara), #ffffff);
+        }
+
+        .grid2 {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 28px;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .hero p {
+            color: var(--suave);
+            margin: 12px 0 20px;
+        }
+
+        .hero-botoes {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+            padding: 22px;
+        }
+
+        .lista {
+            list-style: none;
+            display: grid;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .lista li::before {
+            content: "✓ ";
+            color: var(--primaria);
+            font-weight: bold;
+        }
+
+        /* Seções e catálogo */
+
+        .alt {
+            background: var(--alt);
+        }
+
+        .container {
+            max-width: var(--max);
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .titulo-secao {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .descricao-secao {
+            text-align: center;
+            color: var(--suave);
+            margin-bottom: 30px;
+        }
+
+        .categoria {
+            margin-top: 40px;
+        }
+
+        .categoria h3 {
+            font-size: 23px;
+        }
+
+        .categoria>p {
+            color: var(--suave);
+            margin-bottom: 18px;
+        }
+
+        .produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .produto {
+            background: white;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .produto img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .informacoes {
+            padding: 15px;
+        }
+
+        .informacoes h4 {
+            margin-bottom: 7px;
+            font-size: 17px;
+        }
+
+        .informacoes p {
+            color: var(--suave);
+            font-size: 14px;
+        }
+
+        .preco {
+            display: block;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .informacoes .btn {
+            display: block;
+            margin-top: 12px;
+        }
+
+        /* Sobre */
+
+        .sobre {
+            background: var(--clara);
+        }
+
+        .sobre p {
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+            color: var(--suave);
+        }
+
+        /* Contato */
+
+        .form-box {
+            max-width: 550px;
+            margin: auto;
+            background: white;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+            padding: 25px;
+        }
+
+        .campo {
+            margin-bottom: 14px;
+        }
+
+        .campo label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .campo input,
+        .campo select,
+        .campo textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        .ok-msg {
+            display: none;
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid var(--ok);
+            padding: 12px;
+            border-radius: 7px;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        /* Localização */
+
+        .localizacao {
+            background: var(--clara);
+            text-align: center;
+        }
+
+        .localizacao p {
+            color: var(--suave);
+            margin: 10px 0;
+        }
+
+        .local-box {
+            max-width: 550px;
+            margin: 20px auto 0;
+            padding: 22px;
+            background: white;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+        }
+
+        /* Rodapé */
+
+        footer {
+            background: #111111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+        }
+
+        /* Painel JSON */
+
+        .fab {
+            position: fixed;
+            bottom: 18px;
+            right: 18px;
+            z-index: 999;
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: #7c3aed;
+            color: white;
+            border: none;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        .dbg {
+            position: fixed;
+            bottom: 80px;
+            right: 18px;
+            z-index: 998;
+            width: 330px;
+            max-width: calc(100vw - 36px);
+            background: #111827;
+            color: white;
+            border: 2px solid #7c3aed;
+            border-radius: 10px;
+            padding: 14px;
+            font-size: 13px;
+            display: none;
+        }
+
+        .dbg.on {
+            display: block;
+        }
+
+        .dbg-stat {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px dashed #444444;
+        }
+
+        .dbg-btns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 7px;
+            margin-top: 12px;
+        }
+
+        .dbg-btns button {
+            background: #293548;
+            color: white;
+            border: 1px solid #444444;
+            padding: 8px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .dbg-btns .pri {
+            background: #7c3aed;
+        }
+
+        .dbg textarea {
+            width: 100%;
+            height: 100px;
+            margin-top: 10px;
+            padding: 7px;
+            background: #020617;
+            color: #38bdf8;
+            border: 1px solid #444444;
+            border-radius: 5px;
+            font-size: 11px;
+        }
+
+        /* Responsividade */
+
+        @media (max-width: 740px) {
+            .grid2 {
+                grid-template-columns: 1fr;
+            }
+
+            .head {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .produto img {
+                height: 230px;
+            }
+
+            .hero-botoes {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#principal" class="skip">Pular para o conteúdo</a>
+
+    <!-- 4. CABEÇALHO -->
+
+    <header>
+        <div class="wrap head">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-box">P</span>
+                <span>PONTO RUBRO</span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#colecao">Coleção</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+                <a href="#localizacao">Localização</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="principal">
+
+        <!-- 5. APRESENTAÇÃO -->
+
+        <section class="hero" id="inicio" data-section="hero">
+
+            <div class="wrap grid2">
+
+                <div>
+
+                    <h1>Ponto Rubro: Moda Feminina com Personalidade</h1>
+
+                    <p>
+                        Na Ponto Rubro você encontra roupas nos estilos
+                        Dark Feminine, Streetwear e Y2K.
+                        Escolha seu estilo e monte looks do seu jeito.
+                    </p>
+
+                    <div class="hero-botoes">
+
+                        <a href="#colecao" class="btn" data-track="cta-colecao">
+                            Ver Coleção →
+                        </a>
+
+                        <a href="#sobre" class="btn btn-out" data-track="cta-sobre">
+                            Conhecer a Loja
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <aside class="card">
+
+                    <h3>Por que escolher a Ponto Rubro?</h3>
+
+                    <ul class="lista">
+                        <li>Moda feminina com personalidade</li>
+                        <li>Estilos Dark, Streetwear e Y2K</li>
+                        <li>Peças para diferentes ocasiões</li>
+                    </ul>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+        <!-- 6. DESTAQUES -->
+
+        <section class="alt" id="destaques" data-section="destaques">
+
+            <div class="wrap">
+
+                <h2>Conheça nossos estilos</h2>
+
+                <p>
+                    Encontre roupas que combinam com sua personalidade.
+                </p>
+
+                <div class="produtos">
+
+                    <article class="card">
+                        <h3>🖤 Dark Feminine</h3>
+                        <p>
+                            Um estilo elegante e marcante,
+                            com peças pretas, couro e looks sofisticados.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>⚡ Streetwear</h3>
+                        <p>
+                            Moda urbana e despojada,
+                            com camisetas oversized, jaquetas e jeans.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>💿 Y2K — Anos 2000</h3>
+                        <p>
+                            Tendências dos anos 2000,
+                            com brilho, jeans de cintura baixa e acessórios.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 7. CATÁLOGO -->
+
+        <section id="colecao" data-section="colecao">
+
+            <div class="wrap">
+
+                <h2 class="titulo-secao">Nossa Coleção</h2>
+
+                <p class="descricao-secao">
+                    Confira alguns produtos da Ponto Rubro.
+                    Para consultar preços e tamanhos, entre em contato.
+                </p>
+
+                <!-- DARK FEMININE -->
+
+                <div class="categoria">
+
+                    <h3>🖤 Moda Dark Feminine</h3>
+
+                    <p>
+                        Elegância e sofisticação com vestidos,
+                        conjuntos e roupas pretas.
+                    </p>
+
+                    <div class="produtos">
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/34148370/pexels-photo-34148370.jpeg"
+                                alt="Vestido preto elegante">
+
+                            <div class="informacoes">
+                                <h4>Vestido preto elegante</h4>
+                                <p>Uma opção sofisticada para ocasiões especiais.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-vestido">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/33187155/pexels-photo-33187155.jpeg"
+                                alt="Conjunto preto feminino">
+
+                            <div class="informacoes">
+                                <h4>Conjunto Black</h4>
+                                <p>Peças de alto padrão para um look completo.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-conjunto">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/32100317/pexels-photo-32100317.jpeg"
+                                alt="Look dark elegante">
+
+                            <div class="informacoes">
+                                <h4>Look sofisticado</h4>
+                                <p>Produção moderna com uma pegada elegante.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-look">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- STREETWEAR -->
+
+                <div class="categoria">
+
+                    <h3>⚡ Streetwear</h3>
+
+                    <p>
+                        Moda urbana com camisetas oversized,
+                        jaquetas, Jorts e jeans.
+                    </p>
+
+                    <div class="produtos">
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/23602555/pexels-photo-23602555.jpeg"
+                                alt="Camisa feminina streetwear">
+
+                            <div class="informacoes">
+                                <h4>Camisa básica</h4>
+                                <p>Peças largas e confortáveis para o dia a dia.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-camisa">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/36824241/pexels-photo-36824241.jpeg"
+                                alt="Jaqueta oversized">
+
+                            <div class="informacoes">
+                                <h4>Estilo Oversized</h4>
+                                <p>Jaqueta para combinações com jeans.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-jaqueta">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/38482771/pexels-photo-38482771.jpeg"
+                                alt="Jorts jeans">
+
+                            <div class="informacoes">
+                                <h4>Jorts Jeans</h4>
+                                <p>Jorts básicos que combinam com tudo.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-jorts">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <!-- Y2K -->
+
+                <div class="categoria">
+
+                    <h3>💿 Y2K — Anos 2000</h3>
+
+                    <p>
+                        Uma volta à moda dos anos 2000,
+                        com blusinhas, jeans, brilho e acessórios.
+                    </p>
+
+                    <div class="produtos">
+
+                        <article class="produto">
+                            <img src="https://media.istockphoto.com/id/91568119/pt/foto/rapariga-urbana-de-cal%C3%A7as-de-ganga.jpg?s=1024x1024&w=is&k=20&c=uJfVRLXbnGzdl07JV18pq2ChHKycns5AVKG6alU00e0="
+                                alt="Calça de cintura baixa anos 2000">
+
+                            <div class="informacoes">
+                                <h4>Calça Y2K</h4>
+                                <p>Calça modelo inspirado nos anos 2000.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-calca">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/1876855/pexels-photo-1876855.jpeg"
+                                alt="Top de oncinha">
+
+                            <div class="informacoes">
+                                <h4>Top de oncinha</h4>
+                                <p>Top de amarração de oncinha.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-top">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <img src="https://images.pexels.com/photos/17243568/pexels-photo-17243568.jpeg"
+                                alt="Saia modelo anos 2000">
+
+                            <div class="informacoes">
+                                <h4>Saia modelo Y2K</h4>
+                                <p>Mini saia que combina com qualquer blusinha.</p>
+                                <span class="preco">Consulte o preço</span>
+                                <a href="#contato" class="btn" data-track="produto-saia">Tenho interesse</a>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 8. SOBRE A LOJA -->
+
+        <section class="sobre" id="sobre" data-section="sobre">
+
+            <div class="wrap">
+
+                <h2 class="titulo-secao">Sobre a Ponto Rubro</h2>
+
+                <p>
+                    A Ponto Rubro é uma loja de moda feminina que reúne
+                    diferentes estilos. Nosso objetivo é oferecer opções
+                    para quem gosta de roupas elegantes, moda urbana e
+                    tendências inspiradas nos anos 2000.
+
+                    Aqui cada pessoa pode encontrar peças que combinam
+                    com sua personalidade.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- 9. CONTATO -->
+
+        <section class="alt" id="contato" data-section="contato">
+
+            <div class="wrap">
+
+                <div class="form-box">
+
+                    <h2 class="titulo-secao">Entre em contato</h2>
+
+                    <p class="descricao-secao">
+                        Preencha os campos para consultar uma peça ou tirar dúvidas.
+                    </p>
+
+                    <form id="formProjeto">
+
+                        <div class="campo">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" required placeholder="Digite seu nome">
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">E-mail ou WhatsApp *</label>
+                            <input type="text" id="email" required placeholder="Digite seu contato">
+                        </div>
+
+                        <div class="campo">
+                            <label for="interesse">Como podemos ajudar?</label>
+
+                            <select id="interesse">
+                                <option value="Compra de peças">Compra de peças</option>
+                                <option value="Dúvidas sobre tamanhos">Dúvidas sobre tamanhos</option>
+                                <option value="Frete e entregas">Frete e entregas</option>
+                                <option value="Parcerias">Parcerias</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="persona">Qual estilo você procura?</label>
+
+                            <select id="persona">
+                                <option value="Dark Feminine">Dark Feminine</option>
+                                <option value="Streetwear">Streetwear</option>
+                                <option value="Y2K">Y2K — Anos 2000</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="msg">Mensagem (opcional)</label>
+                            <textarea id="msg" rows="4"
+                                placeholder="Escreva sua dúvida ou a peça que procura"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn" style="width:100%" data-track="form-submit">
+                            Enviar mensagem →
+                        </button>
+
+                        <div id="okMsg" class="ok-msg" role="status">
+                            Obrigado! Sua solicitação foi registrada.
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 10. LOCALIZAÇÃO -->
+
+        <section class="localizacao" id="localizacao" data-section="localizacao">
+
+            <div class="wrap">
+
+                <h2 class="titulo-secao">Nossa Localização</h2>
+
+                <p>
+                    A Ponto Rubro está localizada em Juiz de Fora - MG.
+                </p>
+
+                <div class="local-box">
+
+                    <h3>📍 Juiz de Fora - MG</h3>
+
+                    <p>
+                        Em breve, disponibilizaremos o endereço completo da loja.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 11. RODAPÉ -->
+
+    <footer>
+        <div class="wrap">
+            <p>© 2026 Ponto Rubro — Moda Feminina</p>
+            <p>Dark Feminine • Streetwear • Y2K</p>
+        </div>
+    </footer>
+
+    <!-- 12. PAINEL DE TELEMETRIA E JSON -->
+
+    <button class="fab" id="dbgFab" aria-label="Abrir painel de dados">
+        📊
+    </button>
+
+    <div class="dbg" id="dbgBox" role="dialog" aria-label="Painel de telemetria">
+
+        <strong>📊 Telemetria Local</strong>
+
+        <div class="dbg-stat">
+            <span>Eventos salvos</span>
+            <strong id="stEv">0</strong>
+        </div>
+
+        <div class="dbg-stat">
+            <span>Scroll máximo</span>
+            <strong id="stSc">0%</strong>
+        </div>
+
+        <div class="dbg-stat">
+            <span>Formulários</span>
+            <strong id="stFm">0</strong>
+        </div>
+
+        <div class="dbg-btns">
+
+            <button type="button" class="pri" id="btnExp">
+                Exportar JSON
+            </button>
+
+            <button type="button" id="btnImp">
+                Importar JSON
+            </button>
+
+            <button type="button" id="btnVer">
+                Ver JSON
+            </button>
+
+            <button type="button" id="btnClr">
+                Limpar dados
+            </button>
+
+        </div>
+
+        <input type="file" id="impFile" accept=".json,application/json" hidden>
+
+        <textarea id="dbgJson" readonly placeholder="Clique em Ver JSON..."></textarea>
+
+    </div>
+
+    <!-- 13. JAVASCRIPT -->
+
+    <script>
+
+        (function () {
+
+            var CHAVE = "ponto_rubro_analytics";
+
+            var sessId = "sess_" + Date.now().toString(36);
+
+            var inicio = Date.now();
+            var scrollMax = 0;
+            var formIni = false;
+            var formEnv = false;
+
+            // Ler dados salvos
+
+            function ler() {
+                try {
+                    return JSON.parse(localStorage.getItem(CHAVE) || "[]");
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            // Salvar dados
+
+            function salvar(arr) {
+                try {
+                    localStorage.setItem(CHAVE, JSON.stringify(arr));
+                } catch (e) { }
+            }
+
+            // Registrar eventos
+
+            function reg(tipo, dados) {
+
+                var arr = ler();
+
+                arr.push({
+                    sessao: sessId,
+                    tipo: tipo,
+                    timestamp: Date.now(),
+                    url: location.href,
+                    viewport: {
+                        w: innerWidth,
+                        h: innerHeight
+                    },
+                    scrollY: scrollY,
+                    dados: dados || {}
+                });
+
+                salvar(arr);
+                atualizarUI();
+            }
+
+            // Informações SEO
+
+            function extrairSeoDom() {
+
+                var imgs = Array.from(document.querySelectorAll("img"));
+
+                var semAlt = imgs.filter(function (img) {
+                    return !(img.getAttribute("alt") || "").trim();
+                }).length;
+
+                var texto = (document.body.innerText || "")
+                    .replace(/\s+/g, " ")
+                    .trim();
+
+                return {
+
+                    title: document.title,
+
+                    metaDescription:
+                        document.querySelector('meta[name="description"]')?.content || "",
+
+                    canonical:
+                        document.querySelector('link[rel="canonical"]')?.href || "",
+
+                    htmlLang: document.documentElement.lang,
+
+                    hasViewport:
+                        !!document.querySelector('meta[name="viewport"]'),
+
+                    h1Count: document.querySelectorAll("h1").length,
+
+                    h2Count: document.querySelectorAll("h2").length,
+
+                    h3Count: document.querySelectorAll("h3").length,
+
+                    totalImages: imgs.length,
+
+                    imagesWithoutAlt: semAlt,
+
+                    hasSchemaJsonLd:
+                        !!document.querySelector('script[type="application/ld+json"]'),
+
+                    ctaCount:
+                        document.querySelectorAll("[data-track], button, a.btn").length,
+
+                    wordCount: texto ? texto.split(" ").length : 0
+
+                };
+            }
+
+            // Visita da página
+
+            reg("page_view", {
+                titulo: document.title
+            });
+
+            // Acompanhar rolagem
+
+            addEventListener("scroll", function () {
+
+                var altura =
+                    document.documentElement.scrollHeight - innerHeight;
+
+                var porcentagem = altura > 0
+                    ? Math.round((scrollY / altura) * 100)
+                    : 0;
+
+                if (porcentagem > scrollMax) {
+
+                    scrollMax = porcentagem;
+
+                    if (porcentagem % 25 === 0) {
+                        reg("scroll", {
+                            profundidade: porcentagem
+                        });
+                    }
+
+                    atualizarUI();
+                }
+
+            }, { passive: true });
+
+            // Registrar cliques
+
+            document.addEventListener("click", function (e) {
+
+                if (
+                    e.target.closest("#dbgBox") ||
+                    e.target.closest("#dbgFab")
+                ) {
+                    return;
+                }
+
+                var cta = e.target.closest("[data-track]");
+
+                if (cta) {
+
+                    reg("cta_click", {
+                        track: cta.getAttribute("data-track"),
+                        texto: cta.textContent.trim().slice(0, 40)
+                    });
+
+                }
+
+            });
+
+            // Acompanhar seções
+
+            if ("IntersectionObserver" in window) {
+
+                var observador = new IntersectionObserver(function (entradas) {
+
+                    entradas.forEach(function (entrada) {
+
+                        if (entrada.isIntersecting) {
+
+                            reg("section_view", {
+                                secao: entrada.target.getAttribute("data-section")
+                            });
+
+                        }
+
+                    });
+
+                }, { threshold: 0.45 });
+
+                document.querySelectorAll("[data-section]").forEach(function (secao) {
+                    observador.observe(secao);
+                });
+
+            }
+
+            // Formulário
+
+            var form = document.getElementById("formProjeto");
+
+            form.addEventListener("input", function () {
+
+                if (!formIni) {
+
+                    formIni = true;
+
+                    reg("form_start", {});
+
+                }
+
+            });
+
+            form.addEventListener("submit", function (e) {
+
+                e.preventDefault();
+
+                formEnv = true;
+
+                var nome = document.getElementById("nome").value.trim();
+
+                var email = document.getElementById("email").value.trim();
+
+                var mensagem = document.getElementById("msg").value.trim();
+
+                reg("form_submit", {
+
+                    nome_mascarado: nome
+                        ? nome.split(" ")[0] + " ***"
+                        : "***",
+
+                    contato_mascarado: email.length > 2
+                        ? email.slice(0, 2) + "***"
+                        : "***",
+
+                    servico: document.getElementById("interesse").value,
+
+                    estilo: document.getElementById("persona").value,
+
+                    tem_mensagem: mensagem.length > 0,
+
+                    tamanho_mensagem: mensagem.length
+
+                });
+
+                document.getElementById("okMsg").style.display = "block";
+
+                form.reset();
+
+            });
+
+            // Saída da página
+
+            addEventListener("beforeunload", function () {
+
+                if (formIni && !formEnv) {
+                    reg("form_abandon", {});
+                }
+
+                reg("exit", {
+
+                    duracao_total_s:
+                        Math.round((Date.now() - inicio) / 1000),
+
+                    scroll_max: scrollMax
+
+                });
+
+            });
+
+            // Atualizar painel
+
+            function atualizarUI() {
+
+                var arr = ler();
+
+                document.getElementById("stEv").textContent = arr.length;
+
+                document.getElementById("stSc").textContent = scrollMax + "%";
+
+                document.getElementById("stFm").textContent =
+                    arr.filter(function (x) {
+                        return x.tipo === "form_submit";
+                    }).length;
+
+            }
+
+            // Abrir e fechar painel
+
+            document.getElementById("dbgFab").onclick = function () {
+
+                document.getElementById("dbgBox").classList.toggle("on");
+
+                atualizarUI();
+
+            };
+
+            // Visualizar JSON
+
+            document.getElementById("btnVer").onclick = function () {
+
+                document.getElementById("dbgJson").value =
+                    JSON.stringify({
+
+                        schema: "PontoRubro-Site-Telemetry",
+
+                        seoMeta: extrairSeoDom(),
+
+                        eventos: ler()
+
+                    }, null, 2);
+
+            };
+
+            // Exportar JSON
+
+            document.getElementById("btnExp").onclick = function () {
+
+                var payload = {
+
+                    schema: "PontoRubro-Site-Telemetry",
+
+                    exportedAt: new Date().toISOString(),
+
+                    seoMeta: extrairSeoDom(),
+
+                    eventos: ler()
+
+                };
+
+                var arquivo = new Blob(
+                    [JSON.stringify(payload, null, 2)],
+                    { type: "application/json" }
+                );
+
+                var link = document.createElement("a");
+
+                var url = URL.createObjectURL(arquivo);
+
+                link.href = url;
+
+                link.download = "telemetria-ponto-rubro-" + sessId + ".json";
+
+                link.click();
+
+                URL.revokeObjectURL(url);
+
+            };
+
+            // Importar JSON
+
+            document.getElementById("btnImp").onclick = function () {
+
+                document.getElementById("impFile").click();
+
+            };
+
+            document.getElementById("impFile").onchange = function (e) {
+
+                var arquivo = e.target.files[0];
+
+                if (!arquivo) return;
+
+                var leitor = new FileReader();
+
+                leitor.onload = function () {
+
+                    try {
+
+                        var dados = JSON.parse(leitor.result);
+
+                        var eventos = Array.isArray(dados)
+                            ? dados
+                            : dados.eventos;
+
+                        if (!Array.isArray(eventos)) {
+                            alert("JSON inválido.");
+                            return;
+                        }
+
+                        var atual = ler();
+
+                        salvar(atual.concat(eventos));
+
+                        atualizarUI();
+
+                        alert(eventos.length + " evento(s) importado(s)!");
+
+                    } catch (erro) {
+
+                        alert("Erro ao ler JSON: " + erro.message);
+
+                    }
+
+                    e.target.value = "";
+
+                };
+
+                leitor.readAsText(arquivo);
+
+            };
+
+            // Limpar dados
+
+            document.getElementById("btnClr").onclick = function () {
+
+                if (confirm("Deseja limpar os eventos salvos?")) {
+
+                    localStorage.removeItem(CHAVE);
+
+                    document.getElementById("dbgJson").value = "";
+
+                    atualizarUI();
+
+                }
+
+            };
+
+            atualizarUI();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>
