@@ -1,0 +1,668 @@
+{
+  "schema": "PontoRubro-Site-Telemetry",
+  "exportedAt": "2026-11-30T19:42:33.378Z",
+  "seoMeta": {
+    "title": "Ponto Rubro | Moda Feminina Y2K, Dark e Streetwear",
+    "metaDescription": "Ponto Rubro: loja de moda feminina nos estilos Dark Feminine, Streetwear e Y2K. Confira nossa coleção e encontre seu estilo.",
+    "canonical": "https://letycianebarbosa.github.io/adm3/",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 5,
+    "h3Count": 8,
+    "totalImages": 9,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 17,
+    "wordCount": 463
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mx3o2bpp",
+      "tipo": "page_view",
+      "timestamp": 1796067245008,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Ponto Rubro | Moda Feminina Y2K, Dark e Streetwear"
+      }
+    },
+    {
+      "sessao": "sess_mx3o2bpp",
+      "tipo": "section_view",
+      "timestamp": 1796067245097,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o2bpp",
+      "tipo": "section_view",
+      "timestamp": 1796067245097,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques"
+      }
+    },
+    {
+      "sessao": "sess_mx3o2bpp",
+      "tipo": "exit",
+      "timestamp": 1796067248931,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 4,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "page_view",
+      "timestamp": 1796067480665,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Ponto Rubro | Moda Feminina Y2K, Dark e Streetwear"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067480780,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067480780,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "destaques"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067484040,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 237,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "scroll",
+      "timestamp": 1796067490599,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 888,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067495748,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2218,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067496047,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2723,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067497343,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2795,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067499219,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#inicio",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 569,
+      "dados": {
+        "secao": "destaques"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067499370,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#inicio",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 265,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067501850,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#inicio",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 96,
+      "dados": {
+        "track": "cta-colecao",
+        "texto": "Ver Coleção →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067503354,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#colecao",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 566,
+      "dados": {
+        "secao": "destaques"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067503971,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#colecao",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 265,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067504938,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#colecao",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 146,
+      "dados": {
+        "track": "cta-sobre",
+        "texto": "Conhecer a Loja"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067505296,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2198,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067505647,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2682,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067510265,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 586,
+      "dados": {
+        "secao": "destaques"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067510691,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 273,
+      "dados": {
+        "secao": "hero"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067521663,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2192,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067521997,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2684,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_start",
+      "timestamp": 1796067524733,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2704,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067535324,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3298,
+      "dados": {
+        "secao": "localizacao"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067540538,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_submit",
+      "timestamp": 1796067540539,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "nome_mascarado": "Ana ***",
+        "contato_mascarado": "an***",
+        "servico": "Compra de peças",
+        "estilo": "Streetwear",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067606882,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_submit",
+      "timestamp": 1796067606883,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "nome_mascarado": "Silvya ***",
+        "contato_mascarado": "Si***",
+        "servico": "Dúvidas sobre tamanhos",
+        "estilo": "Streetwear",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 24
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067644129,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_submit",
+      "timestamp": 1796067644130,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "nome_mascarado": "thalkita ***",
+        "contato_mascarado": "te***",
+        "servico": "Frete e entregas",
+        "estilo": "Dark Feminine",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 21
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067672760,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3375,
+      "dados": {
+        "secao": "localizacao"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067673272,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3403,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067704725,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3424,
+      "dados": {
+        "secao": "localizacao"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067708026,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3604,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_submit",
+      "timestamp": 1796067708027,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3604,
+      "dados": {
+        "nome_mascarado": "Hanna ***",
+        "contato_mascarado": "ha***",
+        "servico": "Parcerias",
+        "estilo": "Y2K",
+        "tem_mensagem": true,
+        "tamanho_mensagem": 37
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067709120,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3422,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067717528,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2824,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067718311,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2821,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067719777,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2824,
+      "dados": {
+        "secao": "sobre"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "section_view",
+      "timestamp": 1796067724389,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 2711,
+      "dados": {
+        "secao": "contato"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "cta_click",
+      "timestamp": 1796067748986,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar mensagem →"
+      }
+    },
+    {
+      "sessao": "sess_mx3o7djs",
+      "tipo": "form_submit",
+      "timestamp": 1796067748986,
+      "url": "https://letycianebarbosa-prog.github.io/adm4/#sobre",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 3304,
+      "dados": {
+        "nome_mascarado": "biana ***",
+        "contato_mascarado": "BI***",
+        "servico": "Compra de peças",
+        "estilo": "Y2K",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    }
+  ]
+}
